@@ -1,6 +1,6 @@
 # Customer_trend_analysis
 
-##📌 Project Overview
+# 📌 Project Overview
 The goal of this project is to simulate a corporate-grade end-to-end data analytics workflow, demonstrating the ability to translate raw data into strategic business intelligence by:
 
 ✅ Data Preparation,Modeling & Exploratory Data Analysis (Python): Clean and transform the raw dataset for analysis.
@@ -12,6 +12,6 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
 ✅ Report and Presentation: Write a clear project report summarizing your key findings and business recommendations. Prepare a presentation that visually communicates insights and actionable recommendations to stakeholders.
 
 
-##Dashboard
+# Dashboard
 
 <img width="1295" height="721" alt="Screenshot 2026-12-14 022117" src="https://github.com/user-attachments/assets/f2f16829-0270-49b6-8f63-a308c3fe7afc" />
